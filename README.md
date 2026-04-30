@@ -1,8 +1,8 @@
 # Custom Fill
 
 A personal Chrome extension that replaces typed shortcuts with saved values from
-`customFill.json`. It also adds a Chrome toolbar popup and small page buttons for
-filling fields and viewing shortcuts.
+`customFill.json`. It also adds a Chrome toolbar popup and a small page button
+for viewing shortcuts.
 
 For example, typing `.nkr` in an empty text field replaces it with
 `Nithin kumar reddy`.
@@ -26,10 +26,6 @@ For example, typing `.nkr` in an empty text field replaces it with
 
 Type any key from `customFill.json` into an empty text input, textarea, or
 editable text area. The extension replaces the key as soon as it is typed.
-
-Click the **Fill** button in the bottom-right corner of a page to fill empty
-visible form fields. The extension looks at each field's label, placeholder,
-`name`, `id`, type, and autocomplete hints to decide which value belongs there.
 
 Click the Chrome extension button, or the page **Shortcuts** button, to view all
 shortcuts from `customFill.json` sorted by key.
