@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Custom Fill",
+  "description": "Replace typed shortcuts with saved values from customFill.json.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Custom Fill Shortcuts",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["customFill.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

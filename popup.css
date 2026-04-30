@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 420px;
+  min-height: 480px;
+  margin: 0;
+  background: #ffffff;
+  color: #111827;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  min-height: 480px;
+}
+
+header {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+h1 {
+  margin: 0;
+  font: 700 18px/1.25 Arial, sans-serif;
+}
+
+#message {
+  min-height: 0;
+  padding: 0 16px;
+  color: #4b5563;
+  font: 12px/18px Arial, sans-serif;
+}
+
+#shortcut-list {
+  overflow: auto;
+  padding: 6px 0;
+}
+
+.shortcut-row {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 10px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.shortcut-key {
+  color: #111827;
+  font: 700 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+
+.shortcut-value {
+  color: #374151;
+  font: 13px/1.45 Arial, sans-serif;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
